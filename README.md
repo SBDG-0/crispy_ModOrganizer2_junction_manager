@@ -90,12 +90,10 @@ services in this lightweight version. The interface uses MO2's existing Qt theme
 Translations are supplied with the plugin; it makes no online translation requests.
 No third-party icon files are included or relicensed by this package.
 
-## Sharing
 
-The original source code, SVG artwork, and documentation in this package are
-released under the **MIT License**. Copy, change, redistribute, sublicense, or use
-them commercially while retaining the copyright and permission notices with
-copies or substantial portions. See [LICENSE](LICENSE).
+## License
+
+Licensed under the [MIT License](LICENSE). See the license file for the full terms.
 
 This implementation was written for the functional requirements of Junction Manager. 
 It contains no files, assets, translations, or imports from Symbolic Link Manager .

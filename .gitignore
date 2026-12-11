@@ -28,3 +28,7 @@ backups/
 .images/
 .resources/
 .pytest_cache/
+
+# Generated release workflow output
+/release-artifacts/
+/release-build/

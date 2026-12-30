@@ -119,4 +119,4 @@ rights. The software is supplied without warranty.
 
 ---
 
-made with ❤️ by SavageBulldogOG
+made with ❤️ by SavageBulldog
